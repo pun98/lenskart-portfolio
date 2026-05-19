@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en" data-lens="clear">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puneet Madhav — Product Manager</title>
+  <meta name="description" content="Product Manager. 20/20 vision for India's complicated industries — insurance, lending, and the AI workflows reshaping them." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 32'><circle cx='14' cy='16' r='10' fill='none' stroke='%230F1B2E' stroke-width='3'/><circle cx='50' cy='16' r='10' fill='none' stroke='%230F1B2E' stroke-width='3'/><line x1='24' y1='16' x2='40' y2='16' stroke='%230F1B2E' stroke-width='3'/></svg>" />
+</head>
+<body>
+
+<!-- ============== TOP STRIP (Lenskart-like utility bar) ============== -->
+<div class="util-bar">
+  <span><strong>FREE</strong> intro call · 20 minutes · No commitment</span>
+  <span class="util-bar__divider">·</span>
+  <span>Open to Senior PM / APM roles · India + Remote</span>
+  <span class="util-bar__divider">·</span>
+  <span><strong>Quick reply</strong> within 24h</span>
+</div>
+
+<!-- ============== NAV ============== -->
+<header class="nav" id="nav">
+  <a href="#" class="nav__brand" aria-label="Puneet Madhav home">
+    <svg class="nav__logo" viewBox="0 0 64 32" aria-hidden="true">
+      <circle cx="14" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="50" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <line x1="24" y1="16" x2="40" y2="16" stroke="currentColor" stroke-width="2.5"/>
+    </svg>
+    <span class="nav__name">Puneet Madhav</span>
+  </a>
+
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#frames">Frames</a>
+    <a href="#lenses">Lenses</a>
+    <a href="#prescription">Prescription</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <div class="nav__right">
+    <div class="lens-toggle" role="group" aria-label="Try a different lens">
+      <button data-lens="clear" class="lens-toggle__btn is-active" title="Clear lens — default view" aria-label="Clear lens">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      </button>
+      <button data-lens="sun" class="lens-toggle__btn" title="Sun lens — warm view" aria-label="Sun lens">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button data-lens="night" class="lens-toggle__btn" title="Night lens — dark view" aria-label="Night lens">
+        <svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6 6 0 0 0 10.5 10.5z" fill="currentColor"/></svg>
+      </button>
+      <button data-lens="read" class="lens-toggle__btn" title="Reading lens — focused view" aria-label="Reading lens">
+        <svg viewBox="0 0 24 24"><path d="M3 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3zM21 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <a href="#contact" class="btn btn--gold nav__cta">Try me on →</a>
+  </div>
+
+  <button class="nav__burger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ============== HERO ============== -->
+<section class="hero">
+  <div class="hero__inner">
+    <div class="hero__eyebrow">
+      <span class="dot dot--live"></span>
+      <span>Open to PM roles · Available Q2 2026</span>
+    </div>
+
+    <h1 class="hero__title">
+      <span class="hero__line">20/20 vision</span>
+      <span class="hero__line hero__line--italic">for product.</span>
+      <span class="hero__line hero__line--muted">Built for India's most complicated industries.</span>
+    </h1>
+
+    <p class="hero__sub">
+      Engineering → MBA → Consulting → Product. I work where business logic, regulation, and human behavior collide — insurance, lending, and the AI workflows reshaping them.
+    </p>
+
+    <div class="hero__cta">
+      <a href="#frames" class="btn btn--ink">See selected work →</a>
+      <a href="#prescription" class="btn btn--ghost">Read my approach</a>
+    </div>
+
+    <!-- Glasses SVG centerpiece -->
+    <div class="hero__glasses" aria-hidden="true">
+      <svg viewBox="0 0 560 200" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <linearGradient id="leftLens" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFB800" stop-opacity="0.12"/>
+            <stop offset="100%" stop-color="#FFB800" stop-opacity="0.02"/>
+          </linearGradient>
+          <linearGradient id="rightLens" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00BAC6" stop-opacity="0.12"/>
+            <stop offset="100%" stop-color="#00BAC6" stop-opacity="0.02"/>
+          </linearGradient>
+        </defs>
+        <!-- left lens -->
+        <circle cx="170" cy="100" r="85" fill="url(#leftLens)" stroke="currentColor" stroke-width="3"/>
+        <text x="170" y="92" text-anchor="middle" class="lens-label">USER</text>
+        <text x="170" y="118" text-anchor="middle" class="lens-sublabel">what they need</text>
+        <!-- right lens -->
+        <circle cx="390" cy="100" r="85" fill="url(#rightLens)" stroke="currentColor" stroke-width="3"/>
+        <text x="390" y="92" text-anchor="middle" class="lens-label">BUSINESS</text>
+        <text x="390" y="118" text-anchor="middle" class="lens-sublabel">what it must do</text>
+        <!-- bridge -->
+        <line x1="255" y1="100" x2="305" y2="100" stroke="currentColor" stroke-width="3"/>
+        <!-- temples -->
+        <line x1="85" y1="100" x2="40" y2="92" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <line x1="475" y1="100" x2="520" y2="92" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============== TRUST STRIP ============== -->
+<section class="trust">
+  <p class="trust__label">SEEN THROUGH WORK AT</p>
+  <ul class="trust__logos">
+    <li>BIG&nbsp;4&nbsp;CONSULTING</li>
+    <li>NBFC&nbsp;OPERATIONS</li>
+    <li>INSURTECH</li>
+    <li>AI&nbsp;PLATFORM</li>
+    <li>FINTECH&nbsp;LEADER</li>
+    <li>IIM&nbsp;ALUM</li>
+  </ul>
+  <p class="trust__note">Replace these with real logos once permission is in hand. Until then, segment names work and signal range.</p>
+</section>
+
+<!-- ============== SELECTED FRAMES (CASE STUDIES) ============== -->
+<section class="frames" id="frames">
+  <div class="section-head">
+    <p class="eyebrow">SELECTED FRAMES</p>
+    <h2 class="section-title">Three problems. Three outcomes. <em>One operator.</em></h2>
+    <p class="section-sub">Each frame below is a real product bet — what we shipped, what we cut, what moved.</p>
+  </div>
+
+  <div class="frames__grid">
+
+    <!-- Card 1 -->
+    <a href="case-claims-tat.html" class="frame-card">
+      <div class="frame-card__media frame-card__media--1">
+        <span class="frame-card__tag tag--bestseller">BESTSELLER</span>
+        <span class="frame-card__tag tag--shape">INSURTECH</span>
+        <div class="frame-card__overlay">
+          <span>View case →</span>
+        </div>
+      </div>
+      <div class="frame-card__body">
+        <div class="frame-card__meta">
+          <span>Claims · 2024</span>
+          <span class="rating" aria-label="Impact rating: 5 of 5">
+            <i></i><i></i><i></i><i></i><i></i>
+          </span>
+        </div>
+        <h3 class="frame-card__title">Cutting claims TAT by 47% without breaking a single regulatory checkpoint</h3>
+        <p class="frame-card__desc">Redesigned a 14-step claims flow into 4, by re-architecting where humans and rules met.</p>
+        <div class="frame-card__chips">
+          <span class="chip"><strong>↓47%</strong> TAT</span>
+          <span class="chip"><strong>+22</strong> NPS</span>
+          <span class="chip"><strong>₹3.4cr</strong> opex saved</span>
+        </div>
+        <span class="frame-card__cta">Read the frame <span class="arrow">→</span></span>
+      </div>
+    </a>
+
+    <!-- Card 2 -->
+    <a href="#" class="frame-card frame-card--soon">
+      <div class="frame-card__media frame-card__media--2">
+        <span class="frame-card__tag tag--new">NEW</span>
+        <span class="frame-card__tag tag--shape">AI&nbsp;WORKFLOWS</span>
+      </div>
+      <div class="frame-card__body">
+        <div class="frame-card__meta">
+          <span>AI Automation · 2024</span>
+          <span class="rating" aria-label="Impact rating: 4.5 of 5">
+            <i></i><i></i><i></i><i></i><i class="half"></i>
+          </span>
+        </div>
+        <h3 class="frame-card__title">Putting an LLM in the underwriting loop — without losing the underwriter</h3>
+        <p class="frame-card__desc">Designing the human handoff so AI saves time without erasing accountability.</p>
+        <div class="frame-card__chips">
+          <span class="chip"><strong>3.2x</strong> throughput</span>
+          <span class="chip"><strong>0</strong> compliance breaches</span>
+          <span class="chip"><strong>97%</strong> analyst trust</span>
+        </div>
+        <span class="frame-card__cta">Read the frame <span class="arrow">→</span></span>
+      </div>
+    </a>
+
+    <!-- Card 3 -->
+    <a href="#" class="frame-card frame-card--soon">
+      <div class="frame-card__media frame-card__media--3">
+        <span class="frame-card__tag tag--shape">NBFC&nbsp;OPS</span>
+        <span class="frame-card__tag tag--shape">DIGITAL</span>
+      </div>
+      <div class="frame-card__body">
+        <div class="frame-card__meta">
+          <span>Digital Transformation · 2023</span>
+          <span class="rating" aria-label="Impact rating: 4 of 5">
+            <i></i><i></i><i></i><i></i><i class="empty"></i>
+          </span>
+        </div>
+        <h3 class="frame-card__title">Turning a paper-bound NBFC origination flow into a 9-minute mobile journey</h3>
+        <p class="frame-card__desc">Mapping 80+ field roles, choosing what to digitise first, and shipping in 11 weeks.</p>
+        <div class="frame-card__chips">
+          <span class="chip"><strong>9 min</strong> origination</span>
+          <span class="chip"><strong>+38%</strong> conversion</span>
+          <span class="chip"><strong>12k</strong> field users</span>
+        </div>
+        <span class="frame-card__cta">Read the frame <span class="arrow">→</span></span>
+      </div>
+    </a>
+
+  </div>
+
+  <p class="frames__footer">All three case studies are detailed end-to-end — problem, hypothesis, tradeoffs, experiments, and what I'd do differently.</p>
+</section>
+
+<!-- ============== LENSES (INDUSTRIES) ============== -->
+<section class="lenses" id="lenses">
+  <div class="section-head">
+    <p class="eyebrow">BROWSE BY LENS</p>
+    <h2 class="section-title">The industries I've operated inside.</h2>
+    <p class="section-sub">Click any lens to filter the frames I've built in that category.</p>
+  </div>
+
+  <div class="lenses__grid">
+    <button class="lens-tile" data-filter="insurtech">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l16 6v12c0 11-8 19-16 22-8-3-16-11-16-22V10z" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+      <h4>InsurTech</h4>
+      <p>Claims, underwriting, fraud, distribution</p>
+      <span class="lens-tile__count">3 frames</span>
+    </button>
+
+    <button class="lens-tile" data-filter="ai">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="6" fill="currentColor"/><circle cx="24" cy="24" r="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 4"/></svg>
+      <h4>AI Workflows</h4>
+      <p>LLMs in the loop, human handoff design</p>
+      <span class="lens-tile__count">2 frames</span>
+    </button>
+
+    <button class="lens-tile" data-filter="nbfc">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="20" width="36" height="20" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M6 20l18-12 18 12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+      <h4>NBFC & Lending</h4>
+      <p>Origination, collections, field ops digitisation</p>
+      <span class="lens-tile__count">2 frames</span>
+    </button>
+
+    <button class="lens-tile" data-filter="consumer">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 16h32l-3 24H11z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 16a8 8 0 0116 0" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+      <h4>Consumer Tech</h4>
+      <p>Onboarding, retention, journey design</p>
+      <span class="lens-tile__count">1 frame</span>
+    </button>
+  </div>
+</section>
+
+<!-- ============== PRESCRIPTION (POV / APPROACH) ============== -->
+<section class="rx" id="prescription">
+  <div class="rx__card">
+    <div class="rx__header">
+      <div>
+        <p class="eyebrow eyebrow--light">PRODUCT VISION — Rx</p>
+        <h2 class="rx__title">My prescription for shipping in hard categories.</h2>
+      </div>
+      <div class="rx__patient">
+        <p class="rx__patient-label">PATIENT</p>
+        <p class="rx__patient-name">The Product Org</p>
+        <p class="rx__patient-meta">Issued · 2026 · Refill annually</p>
+      </div>
+    </div>
+
+    <table class="rx__table">
+      <thead>
+        <tr>
+          <th>Power</th>
+          <th>Belief</th>
+          <th>What it means in practice</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="rx__sph">SPH</span></td>
+          <td><strong>Constraints are the brief.</strong></td>
+          <td>In regulated categories, "what we can't do" is the most useful product input. I start there, not at user desire.</td>
+        </tr>
+        <tr>
+          <td><span class="rx__sph">CYL</span></td>
+          <td><strong>Ship the boring version first.</strong></td>
+          <td>Get something measurable in users' hands before optimising for elegance. The interesting product is always version two.</td>
+        </tr>
+        <tr>
+          <td><span class="rx__sph">AXIS</span></td>
+          <td><strong>AI is a workflow, not a feature.</strong></td>
+          <td>Most failed AI products are workflow failures dressed up as model problems. Design the human handoff first.</td>
+        </tr>
+        <tr>
+          <td><span class="rx__sph">ADD</span></td>
+          <td><strong>The metric you can move is the one you understand.</strong></td>
+          <td>I'd rather move one well-defined number than report on a dashboard of vanity metrics.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="rx__signature">
+      <div>
+        <p class="rx__sig-label">Prescribed by</p>
+        <p class="rx__sig-name">Puneet Madhav</p>
+      </div>
+      <svg class="rx__stamp" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="1"/>
+        <text x="50" y="46" text-anchor="middle" font-family="Inter" font-size="10" font-weight="600" fill="currentColor">20/20</text>
+        <text x="50" y="58" text-anchor="middle" font-family="Inter" font-size="6" font-weight="500" fill="currentColor">PRODUCT VISION</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============== ABOUT / SPECS ============== -->
+<section class="about" id="about">
+  <div class="about__grid">
+    <div class="about__left">
+      <p class="eyebrow">THE OPERATOR BEHIND THE FRAMES</p>
+      <h2 class="section-title">Engineering taught me how to build. <em>MBA taught me why.</em> Consulting taught me where it breaks.</h2>
+      <p class="about__body">
+        I trained as an engineer, did an MBA to understand why some products win and most don't, and have spent the last few years in consulting and product roles across insurance, NBFC operations, and AI-led digital transformation — categories where the buyer is rarely the user and the system constraints are as interesting as the user need.
+      </p>
+      <p class="about__body">
+        I'm drawn to consumer brands that take regulated, complex categories and make them feel simple. Eyewear is one of those categories. So is lending. So is insurance. The pattern that unites them: the brand wins by reducing the user's risk of choosing wrong.
+      </p>
+      <p class="about__signature">— Puneet</p>
+    </div>
+
+    <aside class="about__specs">
+      <p class="eyebrow">FRAME SPECS</p>
+      <dl class="specs">
+        <div><dt>Background</dt><dd>B.Tech · MBA · Consulting</dd></div>
+        <div><dt>Sectors</dt><dd>Insurance · NBFC · AI · Consumer</dd></div>
+        <div><dt>Strengths</dt><dd>0→1 in regulated categories</dd></div>
+        <div><dt>Toolkit</dt><dd>PRDs · Journey maps · Experiment design · SQL · Figma · LLM workflows</dd></div>
+        <div><dt>Based in</dt><dd>India · open to relocation</dd></div>
+        <div><dt>Availability</dt><dd>Q2 2026 onwards</dd></div>
+      </dl>
+      <a href="assets/resume.pdf" class="btn btn--ink btn--full" download>Download résumé (PDF)</a>
+    </aside>
+  </div>
+</section>
+
+<!-- ============== TRY ME ON CTA BANNER ============== -->
+<section class="try-banner" id="contact">
+  <div class="try-banner__inner">
+    <div class="try-banner__left">
+      <p class="eyebrow eyebrow--light">TRY ME ON · NO COMMITMENT</p>
+      <h2>Book a 20-minute intro.<br/>See if the fit is right.</h2>
+      <p>Best for hiring conversations, PM problem-solving, or comparing notes on AI workflows in regulated industries.</p>
+      <div class="try-banner__cta">
+        <a href="mailto:pmadhav204@gmail.com" class="btn btn--gold">pmadhav204@gmail.com →</a>
+        <a href="https://cal.com/" class="btn btn--outline-light" target="_blank" rel="noopener">Book 20 min ↗</a>
+      </div>
+      <p class="try-banner__small">Usually respond within 24 hours · Based in India · Open to remote and on-site</p>
+    </div>
+
+    <div class="try-banner__right" aria-hidden="true">
+      <!-- mock product card vibe -->
+      <div class="try-banner__product">
+        <div class="try-banner__product-img">
+          <svg viewBox="0 0 200 100">
+            <circle cx="60" cy="50" r="32" fill="none" stroke="#FAF7F0" stroke-width="3"/>
+            <circle cx="140" cy="50" r="32" fill="none" stroke="#FAF7F0" stroke-width="3"/>
+            <line x1="92" y1="50" x2="108" y2="50" stroke="#FAF7F0" stroke-width="3"/>
+            <line x1="28" y1="50" x2="10" y2="46" stroke="#FAF7F0" stroke-width="3" stroke-linecap="round"/>
+            <line x1="172" y1="50" x2="190" y2="46" stroke="#FAF7F0" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="try-banner__product-body">
+          <p class="try-banner__product-tag">FRAME · PM-001</p>
+          <h4>The Puneet</h4>
+          <div class="try-banner__product-meta">
+            <span class="rating rating--light"><i></i><i></i><i></i><i></i><i></i></span>
+            <span>shipped ✓ scalable ✓ AI-native ✓</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== NOW BAR ============== -->
+<section class="now-bar">
+  <code>
+    now()  <span class="now-bar__sep">›</span>  Currently: Senior Consultant
+    <span class="now-bar__sep">·</span>  Exploring: PM roles in consumer tech
+    <span class="now-bar__sep">·</span>  Reading: <em>Working Backwards</em>
+    <span class="now-bar__sep">·</span>  Updated: <span id="now-date">May 2026</span>
+  </code>
+</section>
+
+<!-- ============== EYE CHART EASTER EGG (FOOTER) ============== -->
+<footer class="eye-chart-footer">
+  <p class="eyebrow eyebrow--center">CAN YOU READ THIS FAR?</p>
+  <p class="eye-chart-footer__intro">If yes, your vision is sharper than 99% of recruiters scanning a portfolio. Here's the message in plain text below.</p>
+
+  <div class="eye-chart" aria-label="Eye chart spelling open to product roles">
+    <div class="eye-chart__row eye-chart__row--1"><span>O</span></div>
+    <div class="eye-chart__row eye-chart__row--2"><span>P</span><span>E</span><span>N</span></div>
+    <div class="eye-chart__row eye-chart__row--3"><span>T</span><span>O</span><span>P</span><span>M</span></div>
+    <div class="eye-chart__row eye-chart__row--4"><span>R</span><span>O</span><span>L</span><span>E</span><span>S</span></div>
+    <div class="eye-chart__row eye-chart__row--5"><span>L</span><span>E</span><span>T</span><span>S</span><span>T</span><span>A</span><span>L</span><span>K</span></div>
+    <div class="eye-chart__row eye-chart__row--6"><span>p</span><span>m</span><span>a</span><span>d</span><span>h</span><span>a</span><span>v</span><span>2</span><span>0</span><span>4</span><span>@</span><span>g</span><span>m</span><span>a</span><span>i</span><span>l</span></div>
+  </div>
+
+  <div class="footer-strip">
+    <div class="footer-strip__left">
+      <svg class="footer-strip__logo" viewBox="0 0 64 32" aria-hidden="true">
+        <circle cx="14" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <circle cx="50" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <line x1="24" y1="16" x2="40" y2="16" stroke="currentColor" stroke-width="2.5"/>
+      </svg>
+      <p>© <span id="footer-year">2026</span> Puneet Madhav · Built by hand, not by template.</p>
+    </div>
+    <div class="footer-strip__right">
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:pmadhav204@gmail.com">Email</a>
+      <a href="assets/resume.pdf" download>Résumé</a>
+    </div>
+  </div>
+
+  <p class="footer-strip__credit">This portfolio borrows thematic inspiration from eyewear retail UX — restraint, photographic clarity, and risk-reducing trust signals — adapted for a PM hiring surface.</p>
+</footer>
+
+<!-- ============== KEYBOARD SHORTCUTS MODAL ============== -->
+<div class="kbd-modal" id="kbdModal" hidden>
+  <div class="kbd-modal__panel">
+    <div class="kbd-modal__head">
+      <h3>Keyboard shortcuts</h3>
+      <button class="kbd-modal__close" aria-label="Close">×</button>
+    </div>
+    <ul>
+      <li><kbd>G</kbd> then <kbd>F</kbd><span>Go to Frames</span></li>
+      <li><kbd>G</kbd> then <kbd>L</kbd><span>Go to Lenses</span></li>
+      <li><kbd>G</kbd> then <kbd>R</kbd><span>Go to Prescription</span></li>
+      <li><kbd>G</kbd> then <kbd>A</kbd><span>Go to About</span></li>
+      <li><kbd>G</kbd> then <kbd>C</kbd><span>Contact</span></li>
+      <li><kbd>1</kbd> – <kbd>4</kbd><span>Cycle lens tint</span></li>
+      <li><kbd>?</kbd><span>Show this menu</span></li>
+    </ul>
+    <p class="kbd-modal__hint">A small UX touch for power users — because PMs notice these things.</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

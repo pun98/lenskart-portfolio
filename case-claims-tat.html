@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en" data-lens="clear">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cutting Claims TAT 47% · Case Study · Puneet Madhav</title>
+  <meta name="description" content="How we redesigned a 14-step claims flow into 4 without breaking a single regulatory checkpoint." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="case-study.css" />
+  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 32'><circle cx='14' cy='16' r='10' fill='none' stroke='%230F1B2E' stroke-width='3'/><circle cx='50' cy='16' r='10' fill='none' stroke='%230F1B2E' stroke-width='3'/><line x1='24' y1='16' x2='40' y2='16' stroke='%230F1B2E' stroke-width='3'/></svg>" />
+</head>
+<body>
+
+<!-- Reading progress bar -->
+<div class="progress-bar" id="progressBar"></div>
+
+<header class="nav" id="nav">
+  <a href="index.html" class="nav__brand">
+    <svg class="nav__logo" viewBox="0 0 64 32" aria-hidden="true">
+      <circle cx="14" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="50" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <line x1="24" y1="16" x2="40" y2="16" stroke="currentColor" stroke-width="2.5"/>
+    </svg>
+    <span class="nav__name">Puneet Madhav</span>
+  </a>
+  <nav class="nav__links">
+    <a href="index.html#frames">Frames</a>
+    <a href="index.html#lenses">Lenses</a>
+    <a href="index.html#prescription">Prescription</a>
+    <a href="index.html#about">About</a>
+  </nav>
+  <div class="nav__right">
+    <a href="index.html" class="btn btn--ghost nav__cta">← Back to all frames</a>
+  </div>
+</header>
+
+<!-- ============== CASE COVER ============== -->
+<section class="case-cover">
+  <div class="case-cover__inner">
+    <div class="case-cover__meta">
+      <a href="index.html#frames" class="case-cover__back">← All frames</a>
+      <span class="case-cover__badges">
+        <span class="case-badge case-badge--bestseller">BESTSELLER</span>
+        <span class="case-badge">INSURTECH</span>
+        <span class="case-badge">2024</span>
+      </span>
+    </div>
+    <h1 class="case-cover__title">
+      Cutting claims TAT by <span class="case-cover__hl">47%</span>
+      <span class="case-cover__italic">— without breaking a single regulatory checkpoint.</span>
+    </h1>
+    <p class="case-cover__sub">
+      A regulated motor-insurance claims flow with 14 steps, 3 handoffs, and a 21-day average TAT. We rebuilt it into a 4-step, 11-day flow. Here's how — including what we cut, what broke, and what I'd do differently.
+    </p>
+    <div class="case-cover__readbar">
+      <span><strong>9 min</strong> read</span>
+      <span class="case-cover__sep">·</span>
+      <span>Role: <strong>Product lead</strong> (consulting engagement)</span>
+      <span class="case-cover__sep">·</span>
+      <span>Team: <strong>1 PM, 2 design, 4 eng, 3 ops</strong></span>
+      <span class="case-cover__sep">·</span>
+      <span>Timeline: <strong>14 weeks</strong></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============== TL;DR ============== -->
+<section class="case-tldr">
+  <div class="tldr-grid">
+    <div class="tldr-card">
+      <p class="eyebrow">THE PROBLEM</p>
+      <p>21-day claims TAT was hurting NPS and creating ₹6cr/yr in regulatory penalty exposure.</p>
+      <div class="tldr-stat"><strong>21 days</strong><span>average TAT, before</span></div>
+    </div>
+    <div class="tldr-card tldr-card--accent">
+      <p class="eyebrow">WHAT WE DID</p>
+      <p>Re-architected where humans, rules, and AI made decisions — collapsing 14 steps to 4.</p>
+      <div class="tldr-stat"><strong>4 steps</strong><span>down from 14</span></div>
+    </div>
+    <div class="tldr-card">
+      <p class="eyebrow">WHAT CHANGED</p>
+      <p>TAT dropped to 11.2 days. NPS lifted +22. ₹3.4cr operating cost saved annually.</p>
+      <div class="tldr-stat"><strong>11.2 days</strong><span>average TAT, after</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CONTEXT ============== -->
+<section class="case-section">
+  <div class="case-section__inner">
+    <p class="eyebrow">CONTEXT</p>
+    <h2 class="case-section__title">Why this problem was worth fighting for.</h2>
+    <p>The client — a mid-size Indian motor insurer — had grown its policy book 38% YoY but its claims function hadn't kept pace. Three things were colliding:</p>
+    <ul class="case-list">
+      <li><strong>User pain.</strong> Customers raising a claim were entering a 14-step opaque process. The first status update arrived on day 6 on average. NPS in the claims segment was -8.</li>
+      <li><strong>Regulatory pressure.</strong> IRDAI had introduced new TAT norms for motor claims under ₹1L. Breaches triggered fines — potential exposure was ₹6cr in the first full year.</li>
+      <li><strong>Operational drag.</strong> Each claim consumed ~9.2 person-hours across 5 roles. Adjusters were spending 70% of their time chasing missing documents.</li>
+    </ul>
+    <div class="case-callout">
+      <p>The brief from the COO was deceptively simple: <em>"Make it faster, but don't break compliance."</em> The interesting product question was hiding inside that "but."</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============== DISCOVERY ============== -->
+<section class="case-section case-section--alt">
+  <div class="case-section__inner">
+    <p class="eyebrow">DISCOVERY</p>
+    <h2 class="case-section__title">Three weeks of looking, before any drawing.</h2>
+    <p>We treated discovery as the leverage point. The team did:</p>
+    <ul class="case-list">
+      <li>14 customer interviews (claim raised in last 90 days, mixed outcomes)</li>
+      <li>3 weeks of in-office shadowing across claims, ops, and surveyor functions</li>
+      <li>Pulled 18 months of process data — 41,000 claims, joined to NPS responses</li>
+      <li>Mapped the as-is journey across every role, document, and SLA gate</li>
+    </ul>
+
+    <div class="case-insight">
+      <p class="case-insight__label">KEY INSIGHT</p>
+      <p class="case-insight__text">"Only 3 of the 14 steps were actually <em>making</em> a decision. The other 11 were <em>moving</em> documents between people."</p>
+    </div>
+
+    <p>The surprising finding: customers didn't hate the 21-day timeline as much as they hated the <em>silence</em>. 73% said they'd accept a 14-day TAT if they got status updates every 48 hours. Which meant: pure speed wasn't the only lever. Predictability was.</p>
+
+    <div class="case-artifact">
+      <div class="case-artifact__svg" aria-hidden="true">
+        <svg viewBox="0 0 600 220">
+          <rect x="0" y="0" width="600" height="220" fill="none" stroke="#E8E4DC"/>
+          <g font-family="JetBrains Mono, monospace" font-size="11" fill="#5A6478">
+            <text x="20" y="24" font-weight="600" fill="#0F1B2E">AS-IS CLAIMS FLOW (simplified)</text>
+            <text x="20" y="50">1. Intimation</text>
+            <text x="20" y="68">2. Doc upload</text>
+            <text x="20" y="86">3. Allocation</text>
+            <text x="20" y="104">4. Surveyor visit</text>
+            <text x="20" y="122">5. Survey report</text>
+            <text x="20" y="140">6. Doc verification</text>
+            <text x="20" y="158">7. Insurer review</text>
+            <text x="20" y="176">8. Approval queue</text>
+            <text x="20" y="194">9. Settlement calc</text>
+            <text x="160" y="50">10. Customer approval</text>
+            <text x="160" y="68">11. Finance check</text>
+            <text x="160" y="86">12. Payout</text>
+            <text x="160" y="104">13. Reconciliation</text>
+            <text x="160" y="122">14. Closure</text>
+          </g>
+          <g font-family="JetBrains Mono, monospace" font-size="11" fill="#0F1B2E">
+            <text x="350" y="24" font-weight="600">TO-BE (after redesign)</text>
+            <text x="350" y="50">1. Intimation + auto-triage (AI)</text>
+            <text x="350" y="78">2. Surveyor visit + on-site approval</text>
+            <text x="350" y="106">3. Auto-settlement calc + customer ack</text>
+            <text x="350" y="134">4. Payout + closure</text>
+          </g>
+          <line x1="320" y1="40" x2="340" y2="40" stroke="#FFB800" stroke-width="2"/>
+          <text x="312" y="44" font-size="14" fill="#FFB800" font-weight="700">→</text>
+        </svg>
+      </div>
+      <p class="case-artifact__caption">Process redesign — 14 steps collapsed to 4 by combining decisioning, automating handoffs, and pushing approval upstream.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============== HYPOTHESIS ============== -->
+<section class="case-section">
+  <div class="case-section__inner">
+    <p class="eyebrow">HYPOTHESIS</p>
+    <h2 class="case-section__title">What we believed — and what we'd do to test it.</h2>
+
+    <div class="case-hypothesis">
+      <p class="case-hypothesis__lead">If we <strong>collapse decisioning into the surveyor's on-site visit</strong>, then <strong>TAT will drop by ~40%</strong>, because <strong>the longest delays are queue times between roles, not the work itself.</strong></p>
+    </div>
+
+    <p>We weighed two competing hypotheses against this one:</p>
+    <ol class="case-list case-list--numbered">
+      <li><strong>"Just automate documentation."</strong> Lower risk, but data showed paperwork was only 28% of TAT. Modeled outcome: ~15% improvement. Rejected.</li>
+      <li><strong>"Build a customer self-service portal."</strong> Sexier, but our research showed claimants didn't <em>want</em> to do the work — they wanted certainty. Modeled outcome: better NPS, no TAT impact. Pushed to phase 2.</li>
+      <li><strong>"Push approval to the surveyor."</strong> Higher risk (compliance), highest impact. <em>Chose this.</em></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============== DECISION FRAMEWORK ============== -->
+<section class="case-section case-section--alt">
+  <div class="case-section__inner">
+    <p class="eyebrow">DECISIONS &amp; TRADEOFFS</p>
+    <h2 class="case-section__title">What we built — and what we deliberately didn't.</h2>
+
+    <div class="case-decision">
+      <div class="case-decision__col case-decision__col--in">
+        <h3>In scope</h3>
+        <ul>
+          <li>Surveyor mobile app with on-site approval (up to ₹50k)</li>
+          <li>AI auto-triage at intimation (severity + fraud risk)</li>
+          <li>Customer status SMS every 48 hours, mandatory</li>
+          <li>Auto-settlement calculation for clean claims</li>
+        </ul>
+      </div>
+      <div class="case-decision__col case-decision__col--out">
+        <h3>Explicitly out of scope</h3>
+        <ul>
+          <li>Customer self-service claims raising (phase 2)</li>
+          <li>Claims above ₹50k still routed through manual approval</li>
+          <li>WhatsApp updates (regulatory ambiguity, deferred)</li>
+          <li>Surveyor reassignment logic (kept manual, low frequency)</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="case-section__h3">The prioritisation matrix</h3>
+    <table class="case-table">
+      <thead>
+        <tr><th>Initiative</th><th>Impact on TAT</th><th>Eng effort</th><th>Compliance risk</th><th>Decision</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Surveyor on-site approval</td><td>High (~6 days)</td><td>L</td><td>Medium</td><td><strong class="ship">Ship</strong></td></tr>
+        <tr><td>AI auto-triage at intake</td><td>Medium (~2 days)</td><td>M</td><td>Low</td><td><strong class="ship">Ship</strong></td></tr>
+        <tr><td>Status SMS engine</td><td>Low TAT, high NPS</td><td>S</td><td>None</td><td><strong class="ship">Ship</strong></td></tr>
+        <tr><td>Customer portal</td><td>Low</td><td>L</td><td>Low</td><td><strong class="park">Park</strong></td></tr>
+        <tr><td>Doc OCR + auto-fill</td><td>Medium</td><td>L</td><td>Low</td><td><strong class="park">Phase 2</strong></td></tr>
+      </tbody>
+    </table>
+
+    <div class="case-callout">
+      <p><strong>The hardest tradeoff:</strong> the surveyor approval limit. Compliance wanted ₹25k. Ops wanted ₹100k. We ran the numbers — ₹50k captured 71% of claim volume with a compliance-acceptable risk profile. The COO signed off in one meeting because the data made the call, not us.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============== EXECUTION ============== -->
+<section class="case-section">
+  <div class="case-section__inner">
+    <p class="eyebrow">EXECUTION</p>
+    <h2 class="case-section__title">How we shipped — in 14 weeks, not 14 months.</h2>
+
+    <div class="case-timeline">
+      <div class="case-timeline__item">
+        <span class="case-timeline__num">W1–3</span>
+        <div>
+          <h4>Discovery + journey mapping</h4>
+          <p>Interviews, shadowing, data pull. Signed off on the hypothesis with the COO before any design started.</p>
+        </div>
+      </div>
+      <div class="case-timeline__item">
+        <span class="case-timeline__num">W4–6</span>
+        <div>
+          <h4>Surveyor app v0 (paper prototype → Figma → first build)</h4>
+          <p>Tested 3 versions with 8 surveyors. v3 had a "confidence score" UI that made approval calls visibly auditable — a key compliance win.</p>
+        </div>
+      </div>
+      <div class="case-timeline__item">
+        <span class="case-timeline__num">W7–10</span>
+        <div>
+          <h4>AI triage model + status engine</h4>
+          <p>Built a severity classifier on 18 months of historical data. 91% precision on auto-routing decisions in the holdout set. Status SMS engine shipped in parallel.</p>
+        </div>
+      </div>
+      <div class="case-timeline__item">
+        <span class="case-timeline__num">W11–12</span>
+        <div>
+          <h4>Pilot — 1 region, 2,400 claims</h4>
+          <p>Ran a 4-week pilot in Pune. Treatment vs. control. Two surveyors flagged a UI issue with sign-off that we caught and fixed before national rollout.</p>
+        </div>
+      </div>
+      <div class="case-timeline__item">
+        <span class="case-timeline__num">W13–14</span>
+        <div>
+          <h4>National rollout</h4>
+          <p>Staggered launch across 7 regions, gated by NPS and TAT moving in the right direction in each. No region rolled back.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== EXPERIMENTATION ============== -->
+<section class="case-section case-section--alt">
+  <div class="case-section__inner">
+    <p class="eyebrow">EXPERIMENTATION</p>
+    <h2 class="case-section__title">How we measured — and what we'd have done differently.</h2>
+
+    <table class="case-table">
+      <thead>
+        <tr><th>Metric</th><th>Baseline</th><th>Target</th><th>Pilot result</th><th>National (6 mo)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Claims TAT (days)</td><td>21.4</td><td>≤14</td><td>12.1</td><td><strong>11.2</strong></td></tr>
+        <tr><td>NPS (claims segment)</td><td>-8</td><td>+10</td><td>+19</td><td><strong>+22</strong></td></tr>
+        <tr><td>Cost per claim (₹)</td><td>2,840</td><td>≤2,200</td><td>1,920</td><td><strong>1,790</strong></td></tr>
+        <tr><td>Surveyor approval accuracy</td><td>—</td><td>≥97%</td><td>97.4%</td><td><strong>98.1%</strong></td></tr>
+        <tr><td>Compliance breaches</td><td>3.4/mo</td><td>0</td><td>0</td><td><strong>0</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============== OUTCOMES ============== -->
+<section class="case-outcomes">
+  <div class="case-outcomes__inner">
+    <p class="eyebrow eyebrow--light">OUTCOMES — 6 MONTHS POST-LAUNCH</p>
+    <h2>The numbers, plain.</h2>
+
+    <div class="case-outcomes__grid">
+      <div class="case-outcome">
+        <span class="case-outcome__num">↓47%</span>
+        <p>Claims TAT, 21.4 → 11.2 days</p>
+      </div>
+      <div class="case-outcome">
+        <span class="case-outcome__num">+22</span>
+        <p>NPS lift, claims segment</p>
+      </div>
+      <div class="case-outcome">
+        <span class="case-outcome__num">₹3.4cr</span>
+        <p>Annualised opex saved</p>
+      </div>
+      <div class="case-outcome">
+        <span class="case-outcome__num">0</span>
+        <p>Compliance breaches in 6 months</p>
+      </div>
+    </div>
+
+    <blockquote class="case-quote">
+      "The work changed the way our adjusters think about their job. They went from being documentation movers to being decision makers."
+      <cite>— COO, Insurance client</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ============== REFLECTION ============== -->
+<section class="case-section">
+  <div class="case-section__inner">
+    <p class="eyebrow">WHAT I'D DO DIFFERENTLY</p>
+    <h2 class="case-section__title">Two honest reflections.</h2>
+
+    <div class="case-reflection">
+      <h4>1. I would have shipped the status SMS engine in week 4, alone.</h4>
+      <p>The single highest-NPS lever wasn't speed — it was predictability. We could have shipped status updates in 10 days as a standalone improvement, banked the NPS win, and bought political capital for the harder structural change. I bundled it with the bigger project and delayed user value by ~10 weeks.</p>
+    </div>
+
+    <div class="case-reflection">
+      <h4>2. I underestimated change-management time.</h4>
+      <p>The surveyor app worked. The surveyors needed convincing. I budgeted 1 week of training; we needed 3. The pattern is generalisable: in regulated, role-heavy industries, the product change is the easy part. The role change is the hard part. I'd add a "change runway" line item to every project plan going forward.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============== TAKEAWAY ============== -->
+<section class="case-section case-section--alt">
+  <div class="case-section__inner case-takeaway">
+    <p class="eyebrow">WHAT I TOOK INTO THE NEXT ROLE</p>
+    <h2 class="case-section__title case-takeaway__title">
+      <em>"In regulated industries, the most useful product question is rarely 'what do users want?' — it's 'where is the queue, and why?'"</em>
+    </h2>
+    <p>This principle now sits at the top of my discovery checklist. It's also why I'm interested in consumer-facing brands that operate inside regulated categories — eyewear, prescriptions, healthcare-adjacent commerce — where the queue is invisible to the customer but very real underneath.</p>
+  </div>
+</section>
+
+<!-- ============== NEXT / CTA ============== -->
+<section class="case-next">
+  <div class="case-next__inner">
+    <a href="index.html#frames" class="case-next__link">
+      <span class="eyebrow">← BACK</span>
+      <h3>All frames</h3>
+      <p>Browse the full case study collection.</p>
+    </a>
+    <a href="mailto:pmadhav204@gmail.com" class="case-next__link case-next__link--cta">
+      <span class="eyebrow">DISCUSS THIS WORK</span>
+      <h3>Book a 20-min intro →</h3>
+      <p>Best for hiring conversations or comparing notes on claims, AI workflows, or regulated-category product.</p>
+    </a>
+  </div>
+</section>
+
+<footer class="eye-chart-footer">
+  <div class="footer-strip">
+    <div class="footer-strip__left">
+      <svg class="footer-strip__logo" viewBox="0 0 64 32" aria-hidden="true">
+        <circle cx="14" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <circle cx="50" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <line x1="24" y1="16" x2="40" y2="16" stroke="currentColor" stroke-width="2.5"/>
+      </svg>
+      <p>© <span id="footer-year">2026</span> Puneet Madhav</p>
+    </div>
+    <div class="footer-strip__right">
+      <a href="index.html">Home</a>
+      <a href="mailto:pmadhav204@gmail.com">Email</a>
+      <a href="assets/resume.pdf" download>Résumé</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // reading progress bar
+  (function(){
+    const bar = document.getElementById('progressBar');
+    if (!bar) return;
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+      bar.style.width = pct + '%';
+    }, { passive: true });
+  })();
+</script>
+</body>
+</html>
